@@ -1,3 +1,5 @@
 *.nc 
 *.tif 
 EarthEngine/ 
+hybas_sa_lev04_v1c.*
+*.tif
